@@ -3,8 +3,10 @@ import Navbar from "./scenes/Navbar";
 import useMediaQuery from "./hooks/useMediaQuery";
 import DotGroup from "./scenes/DotGroup";
 import Landing from "./scenes/Landing";
-import MySkills from "./scenes/MySkills"
-import Projects from "./scenes/Projects/Projects"
+import MySkill from "./scenes/MySkill"
+import Experience from "./scenes/Experience"
+import Projects from "./scenes/Projects"
+import Contact from "./scenes/Contact"
 import Footer from "./scenes/Footer"
 import LineGradient from "./components/LineGradient"
 
@@ -43,13 +45,22 @@ function App() {
       </div>
 
         <LineGradient />
-        <div className="w-5/6 mx-auto md:h-full">
-          <MySkills />
+        <div className="w-5/6 mx-auto">
+          <MySkill />
         </div>
 
         <LineGradient />
-        <div className="w-5/6 mx-auto md:h-full">
+        <div className="w-5/6 mx-auto ">
+          <Experience />
+        </div>
+
+        <LineGradient />
+        <div className="w-5/6 mx-auto">
           <Projects />
+        </div>
+        <LineGradient />
+        <div className="w-5/6 mx-auto">
+          <Contact />
         </div>
 
         <Footer/>

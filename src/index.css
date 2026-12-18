@@ -11,7 +11,7 @@ body,
 #root,
 .app {
     height: 100%;
-    background-image: url("../src/assets/universe_three.jpg");
+    background-image: url("./assets/universe_three.jpg");
     @apply text-yellow-100
 }
 @font-face {

@@ -50,38 +50,46 @@ const Landing = ({setSelectedPage}) => {
                     </span> 
                 </p>
                 <p className='mt-10 mb-7 text-sm text-center md:text-start leading-loose'>
-                    I am Web Developer based in Myanmar. Designing websites are what I've been doing already for two years in work and in my free time from seniors and self-taught lessons.I custom-coded a variety of websites, ranging from simple e-shops to complex platforms with a variety of functions.
+                    I am Web Developer From Myanmar. Designing websites are what I've been doing already for two years in work and in my free time from seniors and self-taught lessons.I custom-coded a variety of websites, ranging from simple e-shops to complex platforms with a variety of functions.
                 </p>
 
             </motion.div>
-            {/* {Call to Action} */}
+            {/* {Action} */}
 
+            
             <motion.div
-                className='flex mt-5 justify-center md:justify-start'
-                initial="hidden" whileInView="visible"
-                viewport={{once: true, amount: 0.5}}
-                transition={{delay: 0.2, duration: 0.5}}
+                className="flex flex-wrap gap-4 mt-5 justify-center md:justify-start"
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true, amount: 0.5 }}
+                transition={{ delay: 0.2, duration: 0.5 }}
                 variants={{
-                    hidden: {opacity: 0, x: -50},
-                    visible: { opacity: 1, x: 0}
+                    hidden: { opacity: 0, x: -50 },
+                    visible: { opacity: 1, x: 0 }
                 }}
             >
-                <AnchorLink className='bg-gradient-sunset text-dark-blue rounded-sm py-2 px-7 font-semibold
-                    hover:bg-yellow-200 hover:text-orange-700 transition duration-500'
+                {/* Contact Button */}
+                <AnchorLink
+                    className="bg-gradient-sunset text-dark-blue rounded-sm py-2 px-7 font-semibold
+                    hover:bg-yellow-200 hover:text-fuchsia-950 transition duration-500"
                     onClick={() => setSelectedPage("contact")}
                     href="#contact"
                 >
                     Contact Me
                 </AnchorLink>
-                <AnchorLink className='rounded-r-sm bg-gradient-sunset py-0.5 pr-0.5'
-                    onClick={() => setSelectedPage("contact")}
-                    href="#contact">
-                        <div className='bg-dark-blue hover:text-fuchsia-400 px-7 font-semibold transition duration-500
-                            w-full h-full flex items-center justify-center font-playfait'>
-                            Let's talk
-                        </div>
-                </AnchorLink>
+
+                {/* Download Resume Button */}
+                <a
+                    href="/resume.pdf"
+                    download="My_Resume.pdf"
+                    className="border border-blue-400 text-white rounded-sm py-2 px-7
+                    font-semibold hover:bg-blue-400 hover:text-dark-blue
+                    transition duration-500"
+                >
+                    Download Resume
+                </a>
             </motion.div>
+
 
             <motion.div
                 className='flex mt-5 justify-center md:justify-start'

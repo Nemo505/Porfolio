@@ -22,17 +22,24 @@ const DotGroup = ({ selectedPage, setSelectedPage }) => {
             onClick={() => setSelectedPage("skills")}
         />
         <AnchorLink 
+            className={`${selectedPage === 'experiences' ? selectedStyles : "bg-fuchsia-500"}
+            w-3 h-3 rounded-full`}
+            href="#experiences"
+            onClick={() => setSelectedPage("experiences")}
+        />
+        <AnchorLink 
             className={`${selectedPage === 'projects' ? selectedStyles : "bg-fuchsia-500"}
             w-3 h-3 rounded-full`}
             href="#projects"
             onClick={() => setSelectedPage("projects")}
         />
-        {/* <AnchorLink 
-            className={`${selectedPage === 'testimonial' ? selectedStyles : "bg-fuchsia-500"}
+        <AnchorLink 
+            className={`${selectedPage === 'contact' ? selectedStyles : "bg-fuchsia-500"}
             w-3 h-3 rounded-full`}
-            href="#home"
-            onClick={() => setSelectedPage("testimonial")}
-        /> */}
+            href="#contact"
+            onClick={() => setSelectedPage("contact")}
+        />
+        
     </div>
   )  
 };

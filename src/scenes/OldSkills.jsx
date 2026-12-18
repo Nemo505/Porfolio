@@ -2,7 +2,7 @@ import React from 'react'
 import LineGradient from '../components/LineGradient'
 import useMediaQuery from '../hooks/useMediaQuery'
 import { motion } from "framer-motion";
-import "./mySkill.css"
+import "./oldSkill.css"
 
 const MySkills = () => {
     const aboveMediumScreens = useMediaQuery("(min-width: 1060px)")

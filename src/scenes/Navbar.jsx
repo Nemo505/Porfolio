@@ -41,6 +41,10 @@ const Navbar = ({isTopPage, selectedPage, setSelectedPage}) => {
                         selectedPage={selectedPage}
                         setSelectedPage={setSelectedPage}
                     />
+                    <Link page="Experiences"
+                        selectedPage={selectedPage}
+                        setSelectedPage={setSelectedPage}
+                    />
                     <Link page="Projects"
                         selectedPage={selectedPage}
                         setSelectedPage={setSelectedPage}
@@ -69,7 +73,15 @@ const Navbar = ({isTopPage, selectedPage, setSelectedPage}) => {
                             selectedPage={selectedPage}
                             setSelectedPage={setSelectedPage}
                         />
+                        <Link page="Experiences"
+                            selectedPage={selectedPage}
+                            setSelectedPage={setSelectedPage}
+                        />
                         <Link page="Projects"
+                            selectedPage={selectedPage}
+                            setSelectedPage={setSelectedPage}
+                        />
+                        <Link page="Contact"
                             selectedPage={selectedPage}
                             setSelectedPage={setSelectedPage}
                         />
