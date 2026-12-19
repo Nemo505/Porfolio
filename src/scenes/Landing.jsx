@@ -80,8 +80,8 @@ const Landing = ({setSelectedPage}) => {
 
                 {/* Download Resume Button */}
                 <a
-                    href="/resume.pdf"
-                    download="My_Resume.pdf"
+                    href="/履歴書.numbers"
+                    download="Shwe_Chyu_Naing_resume.numbers"
                     className="border border-blue-400 text-white rounded-sm py-2 px-7
                     font-semibold hover:bg-blue-400 hover:text-dark-blue
                     transition duration-500"
